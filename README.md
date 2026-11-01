@@ -1,17 +1,11 @@
-Local dev for LeetCode proxy
-
-1) Install Vercel CLI: `npm i -g vercel`
-2) In one terminal: `vercel dev` (serves http://localhost:3000/api/*)
-3) In another terminal: `npm run dev` (serves http://localhost:8080)
-4) Optional: set VITE_API_BASE to override API base (e.g. your deployed domain)
-   - Windows PowerShell: `$env:VITE_API_BASE="https://YOUR_APP.vercel.app"; npm run dev`
-
 # Hint Hub - AI-Powered DSA Learning Platform
 
 <div align="center">
   <img src="public/lovable-uploads/5c8987ad-b71e-4082-acd9-e9cfda240e82.png" alt="Hint Hub Logo" width="200"/>
   
   **Master Data Structures & Algorithms Through Intelligent Guidance**
+
+  **[Live demo → hint-hub-neon.vercel.app](https://hint-hub-neon.vercel.app/)** · Used by **150+ users**
 </div>
 
 ## 🎯 About Hint Hub
@@ -187,3 +181,11 @@ If you encounter any issues or have questions:
 <div align="center">
   **Ready to master DSA? Start your learning journey with Hint Hub today! 🚀**
 </div>
+
+## 🧪 Local Development: LeetCode Proxy
+
+1) Install Vercel CLI: `npm i -g vercel`
+2) In one terminal: `vercel dev` (serves http://localhost:3000/api/*)
+3) In another terminal: `npm run dev` (serves http://localhost:8080)
+4) Optional: set VITE_API_BASE to override API base (e.g. your deployed domain)
+   - Windows PowerShell: `$env:VITE_API_BASE="https://YOUR_APP.vercel.app"; npm run dev`
