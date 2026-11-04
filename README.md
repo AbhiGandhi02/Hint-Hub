@@ -6,6 +6,8 @@
   **Master Data Structures & Algorithms Through Intelligent Guidance**
 
   **[Live demo → hint-hub-neon.vercel.app](https://hint-hub-neon.vercel.app/)** · Used by **150+ users**
+
+  <img src="docs/demo.gif" alt="HintHub demo" width="800"/>
 </div>
 
 ## 🎯 About Hint Hub
